@@ -1,0 +1,64 @@
+*{box-sizing:border-box}
+:root{--edge:max(3.3vw,(100vw - 1500px)/2);--blue:#3158ef}
+body{margin:0;color:#191919;font:clamp(16px,1.36vw,21px)/1.42 system-ui,sans-serif}
+a{color:inherit;text-underline-offset:.22em}
+a:hover,.text a{color:var(--blue)}
+header,nav,.brand,.banner,footer div{display:flex;align-items:center}
+header{margin:0 var(--edge);padding:20px 0;font-size:16px}
+.brand{gap:9px;text-decoration:none;font-weight:800;line-height:1;letter-spacing:-.04em;font-size:15px}
+.brand img{border-radius:23%}
+nav{gap:5vw;margin:auto;padding-right:6vw}
+nav a:not([aria-current]),footer a{text-decoration:none}
+header a:hover,footer a:hover{text-decoration:underline}
+h1,h2,h3,footer strong{font-family:"Avenir Next",system-ui,sans-serif;font-weight:800;letter-spacing:-.045em;line-height:1.03;margin:0;text-wrap:balance}
+h1{font-size:clamp(56px,6.3vw,104px);line-height:1.05}
+h2{font-size:clamp(36px,4.5vw,76px)}
+h3{font-size:clamp(22px,2vw,32px)}
+section,footer{padding:7vw var(--edge);text-align:center}
+.hero{margin:0 var(--edge);padding:5% 3.3%;border-radius:clamp(20px,2vw,36px);text-align:left;min-height:min(49vw,790px);display:flex;align-items:flex-start;flex-direction:column;justify-content:center;background:#f0f0ef;position:relative;isolation:isolate;overflow:hidden}
+@media(min-width:801px){.hero:before{content:"";position:absolute;inset:0 0 0 38%;z-index:-1;background:linear-gradient(90deg,#f0f0ef,transparent 18%),url(assets/students.jpg) 40% center/cover}}
+.hero p{width:37%;max-width:32em;margin:1.6em 0 2em}
+.button{display:inline-block;color:white;background:var(--blue);border:1px solid #151515;padding:.75em 1.6em;border-radius:4em;text-decoration:none;font-size:clamp(16px,1.3vw,20px)}
+.button:hover{background:#163ac5;color:white}
+.grid,.lookup,.pair,.rows article{display:grid;gap:5vw}
+.grid{grid-template-columns:repeat(3,1fr);margin-top:6vw;font-size:.94em}
+article p{margin:1em auto 0;max-width:34ch}
+svg{width:3.7em;padding:.76em;background:linear-gradient(145deg,#425881,#101c37);stroke:white;fill:none;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round;border-radius:28%;margin-bottom:1.25em}
+.lookup{background:#f2f2f0;grid-template-columns:2fr 3fr;text-align:left;align-items:center}
+.lookup a,figure a{display:block;overflow:hidden;border-radius:24px;background:linear-gradient(135deg,#d1d5da,#fafafa)}
+.lookup img,figure img{display:block;margin:0 auto;border:7px solid #111;border-radius:24px;box-shadow:0 14px 32px #0004}
+.lookup img{width:62%;margin:6% auto;transform:rotate(-5deg)}
+.gallery{background:#191919;color:white;padding-block:5vw}
+.pair{grid-template-columns:1fr 1fr;margin-top:4vw}
+figure{margin:0}
+figure:first-child a{background:linear-gradient(135deg,#11131a,#565862)}
+figure img{width:46%;margin:9% auto -23%;transform:rotate(-12deg);border-radius:14% / 7%;outline:2px solid #888}
+figcaption{margin-top:1.4em;text-transform:uppercase;font-size:.78em;letter-spacing:.12em}
+.rows h2{margin-bottom:4vw}
+.rows article{grid-template-columns:1fr 6fr 10fr;align-items:center;padding:2.5vw 0;border-bottom:1px solid var(--blue)}
+.rows p,.rows svg{margin:0;max-width:none}
+.rows svg{width:3em;stroke:#213153;background:#f2f3f6}
+.banner{background:#fff5ca;justify-content:space-between;padding-block:3.5vw}
+.banner h2{font-size:clamp(30px,3.4vw,54px)}
+footer{text-align:left;padding-block:4vw;font-size:15px}
+footer strong{display:block;text-transform:uppercase;font-size:min(6.1vw,98px);border-bottom:1px solid;padding-bottom:.6em}
+footer div{padding-top:2em;gap:2em;flex-wrap:wrap}
+footer span{margin-right:auto}
+.text{max-width:800px;margin:auto;text-align:left;padding:5vw 24px 10vw;line-height:1.6}
+.text h2{font-size:1.6em;margin-top:1.7em}
+@media(max-width:800px){
+header{flex-direction:column;gap:18px}
+nav{padding:0;gap:8vw;font-size:15px}
+section,footer{padding:56px 6vw}
+.hero{padding:32px 6vw 63vw;background:linear-gradient(#f0f0ef calc(100% - 58vw),transparent calc(100% - 50vw)),url(assets/students.jpg) center bottom/100% auto no-repeat,#f0f0ef}
+.hero p{width:100%;margin:1.2em 0}
+h1{font-size:min(12vw,74px)}
+.grid,.lookup,.pair{grid-template-columns:1fr;gap:36px}
+.grid,.pair{margin-top:38px}
+.gallery,.banner{padding-block:48px}
+.rows article{grid-template-columns:auto 1fr;text-align:left;gap:8px 16px;padding:24px 0}
+.rows svg{grid-row:span 2}
+.banner,footer div{flex-direction:column;gap:20px}
+footer div{align-items:start}
+.text{padding-block:42px}
+}
